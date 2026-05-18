@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="estilo.css">
+    <title>Trabalho redes</title>
+</head>
+
+<body>
+
+<div class="matrix-container">
+    <canvas id="matrix"></canvas>
+</div>
+
+<div class="overlay"></div>
+
+<div class="cabeçalho">
+
+    <h1><u>TRABALHO REDES</u></h1>
+
+    <div class="menu">
+
+        <a href="#" onclick="trocarPagina('main.html')" class="caixa_clicavel">
+            Início
+        </a>
+        <a href="#" onclick="trocarPagina('DNS.html')" class="caixa_clicavel">
+            DNS
+        </a>
+
+        <a href="#" onclick="trocarPagina('deep_web.html')" class="caixa_clicavel">
+            DEEP WEB
+        </a>
+
+        <a href="#" onclick="trocarPagina('darkweb.html')" class="caixa_clicavel">
+            DARK WEB
+        </a>
+        <a href="#" onclick="trocarPagina('rede_tor.html')" class="caixa_clicavel">
+            Dark Web: A rede Tor
+        </a>
+
+        <a href="#" onclick="trocarPagina('Proto.html')" class="caixa_clicavel">
+            Protocolos e Resolução
+        </a>
+
+        <a href="#" onclick="trocarPagina('Redes_O.html')" class="caixa_clicavel">
+            Outras Redes Obscuras
+        </a>
+        <a href="#" onclick="trocarPagina('conclusao.html')" class="caixa_clicavel">
+            Conclusão
+        </a>
+
+        <a href="#" onclick="trocarPagina('referencias.html')" class="caixa_clicavel">
+            Referências
+        </a>
+
+    </div>
+
+</div>
+
+<div class="caixa_central">
+
+    <div class="caixa">
+        <h1> DARK WEB </h1>
+       A Dark Web é uma pequena parte da Deep Web acessível somente por meio de softwares e protocolos específicos. Ela opera em redes sobrepostas (overlay networks).
+<br>
+<br>
+Uma overlay network é uma rede lógica construída sobre a infraestrutura física da internet convencional.
+
+<ul>A internet tradicional fornece a conectividade básica.</ul>
+<ul>A rede sobreposta adiciona regras e protocolos próprios.</ul>
+<ul>Apenas clientes compatíveis conseguem participar.</ul>
+
+É semelhante a um sistema privado de comunicação que utiliza as mesmas estradas da internet, mas com métodos específicos de roteamento e identificação.
+<br>
+<br>
+<br>
+A rede Tor, ou The Onion Router, é um protocolo open source (de código aberto), lançado em 2002 e criado pela marinha americana, originalmente com o objetivo de ser uma forma descentralizada e anônima de navegar pela internet, sem que fosse possível rastrear o caminho percorrido de uma máquina a outra durante uma sessão. Explicaremos, a seguir, o funcionamento do Tor:
+    </div>
+    <img src = "1726750210_img-darkweb.jpg" width="500px">
+</div>
+
+<h3>
+    <u>DIREITOS RESERVADOS AO GRUPO</u>
+</h3>
+
+<script>
+
+function trocarPagina(pagina){
+
+    const overlay = document.querySelector(".overlay");
+
+    overlay.classList.add("animar");
+
+    setTimeout(() => {
+        window.location.href = pagina;
+    }, 900);
+}
+
+</script>
+
+<script src="matrix.js"></script>
+
+</body>
+</html>

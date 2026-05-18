@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="estilo.css">
+    <title>Trabalho redes</title>
+</head>
+
+<body>
+
+<div class="matrix-container">
+    <canvas id="matrix"></canvas>
+</div>
+
+<div class="overlay"></div>
+
+<div class="cabeçalho">
+
+    <h1><u>TRABALHO REDES</u></h1>
+
+    <div class="menu">
+
+        <a href="#" onclick="trocarPagina('main.html')" class="caixa_clicavel">
+            Início
+        </a>
+        <a href="#" onclick="trocarPagina('DNS.html')" class="caixa_clicavel">
+            DNS
+        </a>
+
+        <a href="#" onclick="trocarPagina('deep_web.html')" class="caixa_clicavel">
+            DEEP WEB
+        </a>
+
+        <a href="#" onclick="trocarPagina('darkweb.html')" class="caixa_clicavel">
+            DARK WEB
+        </a>
+        <a href="#" onclick="trocarPagina('rede_tor.html')" class="caixa_clicavel">
+            Dark Web: A rede Tor
+        </a>
+
+        <a href="#" onclick="trocarPagina('Proto.html')" class="caixa_clicavel">
+            Protocolos e Resolução
+        </a>
+
+        <a href="#" onclick="trocarPagina('Redes_O.html')" class="caixa_clicavel">
+            Outras Redes Obscuras
+        </a>
+        <a href="#" onclick="trocarPagina('conclusao.html')" class="caixa_clicavel">
+            Conclusão
+        </a>
+
+        <a href="#" onclick="trocarPagina('referencias.html')" class="caixa_clicavel">
+            Referências
+        </a>
+
+    </div>
+
+</div>
+
+<div class="caixa_central">
+
+    <div class="caixa">
+        <h1> Conclusão </h1>
+        <p>Após esse estudo sobre a complexidade e profundidade da Web, percebe-se que a parte acessada pela maioria dos usuários de Internet no mundo é apenas uma pequena porção da sua verdadeira dimensão. Além disso, notou-se que não necessariamente algo é perigoso por não estar na Surface Web (pode apenas ser algo que necessita de privacidade, como documentos médicos, comunicações corporativas ou denúncias anônimas).  </p>
+        <p> Entretanto, vimos também que existem na Web áreas que exigem muito cuidado, pois podem estar acompanhadas de malwares e usuários mal-intencionados. Partes da Dark Web são utilizadas para atividades ilegais, compartilhamento de informações confidenciais roubadas e outros fins sérios. As próprias tecnologias estudadas, como os Hidden Services e as redes alternativas ao Tor, foram projetadas justamente para dificultar o rastreamento dessas atividades. Logo, o acesso a essas áreas não deve ser feito de forma imprudente. </p>
+        <p> Por fim, uma comparação interessante de se fazer seria entre o que foi estudado e o Princípio da Incerteza de Heisenberg, que diz, na física quântica, que não é possível determinar simultaneamente com precisão a posição e a velocidade de uma partícula. Isso pode ter correlação com a Internet, pois, numa rede, quando se busca anonimato, o resultado é um atraso significativo no tempo de resposta entre as pontas da conexão. Entretanto, quando há necessidade de velocidade na rede, a privacidade é drasticamente reduzida.</p>
+    </div>
+    <img src="deep.png" width="500px">
+</div>
+
+<h3>
+    <u>DIREITOS RESERVADOS AO GRUPO</u>
+</h3>
+
+<script>
+
+function trocarPagina(pagina){
+
+    const overlay = document.querySelector(".overlay");
+
+    overlay.classList.add("animar");
+
+    setTimeout(() => {
+        window.location.href = pagina;
+    }, 900);
+}
+
+</script>
+
+<script src="matrix.js"></script>
+
+</body>
+</html>

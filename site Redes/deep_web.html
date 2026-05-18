@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="estilo.css">
+    <title>Trabalho redes</title>
+</head>
+
+<body>
+
+<div class="matrix-container">
+    <canvas id="matrix"></canvas>
+</div>
+
+<div class="overlay"></div>
+
+<div class="cabeçalho">
+
+    <h1><u>TRABALHO REDES</u></h1>
+
+    <div class="menu">
+
+        <a href="#" onclick="trocarPagina('main.html')" class="caixa_clicavel">
+            Início
+        </a>
+        <a href="#" onclick="trocarPagina('DNS.html')" class="caixa_clicavel">
+            DNS
+        </a>
+
+        <a href="#" onclick="trocarPagina('deep_web.html')" class="caixa_clicavel">
+            DEEP WEB
+        </a>
+
+        <a href="#" onclick="trocarPagina('darkweb.html')" class="caixa_clicavel">
+            DARK WEB
+        </a>
+        <a href="#" onclick="trocarPagina('rede_tor.html')" class="caixa_clicavel">
+            Dark Web: A rede Tor
+        </a>
+
+        <a href="#" onclick="trocarPagina('Proto.html')" class="caixa_clicavel">
+            Protocolos e Resolução
+        </a>
+
+        <a href="#" onclick="trocarPagina('Redes_O.html')" class="caixa_clicavel">
+            Outras Redes Obscuras
+        </a>
+        <a href="#" onclick="trocarPagina('deep_web.html')" class="caixa_clicavel">
+            Conclusão
+        </a>
+
+        <a href="#" onclick="trocarPagina('referencias.html')" class="caixa_clicavel">
+            Referências
+        </a>
+
+
+</div>
+
+<div class="caixa_central">
+    <div class = "caixa">
+        <h1> DEEP WEB </h1>
+        <p>A Deep Web corresponde a todo conteúdo que está disponível na internet, mas que não é indexado pelos mecanismos de busca convencionais. Isso não significa que o conteúdo seja ilegal ou secreto; apenas que ele não está acessível aos crawlers.
+
+Estima-se que a Deep Web seja muito maior do que a Surface Web, pois inclui enormes volumes de dados protegidos ou gerados sob demanda.</p>
+    
+    Barreiras Técnicas que Impedem a Indexação
+ Páginas Geradas Dinamicamente
+
+Muitos sites não armazenam páginas estáticas em HTML. 
+<br><br>
+O conteúdo é gerado em tempo real a partir de consultas em bancos de dados.
+
+Exemplo:
+
+Um catálogo de biblioteca.
+Resultados de busca em um e-commerce.
+
+Como a página só existe após o usuário enviar uma consulta, os crawlers normalmente não conseguem acessar todas as combinações possíveis.
+
+Autenticação
+
+Conteúdos protegidos por login exigem credenciais válidas. Os robôs não possuem autorização para acessar essas áreas.
+<br>
+Exemplos:
+
+<ul>Redes sociais privadas</ul>
+<ul>Sistemas universitários</ul>
+<ul>Painéis administrativos</ul>
+    </div>
+   <div class="secao-web">
+    <h2 class="titulo-secao"></h2>
+
+    <p class="texto-secao">
+    <h1>Firewalls e Restrições de Rede</h1>
+
+Organizações utilizam firewalls para limitar o acesso a sistemas internos, permitindo conexões apenas de usuários autorizados ou de determinados endereços IP.
+
+    <h1>Intranets Corporativas</h1>
+
+As intranets são redes privadas utilizadas dentro de empresas e instituições. Embora usem tecnologias da Web, não são expostas à internet pública.
+</div>
+</div>
+
+<h3>
+    <u>DIREITOS RESERVADOS AO GRUPO</u>
+</h3>
+
+<script>
+
+function trocarPagina(pagina){
+
+    const overlay = document.querySelector(".overlay");
+
+    overlay.classList.add("animar");
+
+    setTimeout(() => {
+        window.location.href = pagina;
+    }, 900);
+}
+
+</script>
+
+<script src="matrix.js"></script>
+
+</body>
+</html>

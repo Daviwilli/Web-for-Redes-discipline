@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="estilo.css">
+    <title>Trabalho redes</title>
+</head>
+
+<body>
+
+<div class="matrix-container">
+    <canvas id="matrix"></canvas>
+</div>
+
+<div class="overlay"></div>
+
+<div class="cabeçalho">
+
+    <h1><u>TRABALHO REDES</u></h1>
+
+    <div class="menu">
+
+        <a href="#" onclick="trocarPagina('main.html')" class="caixa_clicavel">
+            Início
+        </a>
+        <a href="#" onclick="trocarPagina('DNS.html')" class="caixa_clicavel">
+            DNS
+        </a>
+
+        <a href="#" onclick="trocarPagina('deep_web.html')" class="caixa_clicavel">
+            DEEP WEB
+        </a>
+
+        <a href="#" onclick="trocarPagina('darkweb.html')" class="caixa_clicavel">
+            DARK WEB
+        </a>
+        <a href="#" onclick="trocarPagina('rede_tor.html')" class="caixa_clicavel">
+            Dark Web: A rede Tor
+        </a>
+
+        <a href="#" onclick="trocarPagina('Proto.html')" class="caixa_clicavel">
+            Protocolos e Resolução
+        </a>
+
+        <a href="#" onclick="trocarPagina('Redes_O.html')" class="caixa_clicavel">
+            Outras Redes Obscuras
+        </a>
+        <a href="#" onclick="trocarPagina('conclusao.html')" class="caixa_clicavel">
+            Conclusão
+        </a>
+
+        <a href="#" onclick="trocarPagina('referencias.html')" class="caixa_clicavel">
+            Referências
+        </a>
+
+    </div>
+
+</div>
+
+<div class="caixa_central">
+
+    <div class="caixa">
+        <h1> Nós da Rede (Nodes/Relays) </h1>
+       
+<p>A rede Tor tem como base para seu funcionamento um grupo de usuários voluntários que oferecem seus sistemas para servirem como nós dessa rede. Assim, os nós do Tor se dividem em:
+Entry nodes (nós de entrada)
+Os nós de entrada são os que se conectam diretamente com a máquina do usuário.</p>
+
+<h2>Middle nodes (nós de meio)</h2>
+Os nós de meio são os que percorrem o caminho para chegar ao destino final, descriptografando (ida) ou criptografando (volta) os dados a cada sessão.
+OBS: Embora o anonimato nesse caso seja uma vantagem, o tempo de acesso se torna mais lento devido a esse processo, o que é uma desvantagem.
+<br>
+<p>OBS2: Os processos de criptografia entre os middle nodes não garantem que não haverá nós corrompidos no meio do caminho, nem que eles serão seguros.
+Exit nodes (nós de saída)</p>
+Os nós de saída são os que se conectam diretamente com a máquina de destino da busca.
+OBS: A navegação pela rede Tor não é criptografada ponta a ponta (end-to-end), pois a sessão entre os exit nodes e a máquina destino não é criptografada, ou seja, não há garantia de que o Tor não irá expor o usuário.
+
+
+    </div>
+    <div class="secao-web">
+    <h2 class="titulo-secao"></h2>
+
+    <p class="texto-secao">
+    <h1>Roteamento em Cebola (Onion Routing)</h1>
+
+    </p>Para acessar a Dark Web, o usuário utiliza o navegador Tor, que se conecta a um diretório contendo informações sobre diversos nós da rede e suas chaves de criptografia. Com esses dados, o navegador escolhe um caminho pela rede e estabelece uma conexão segura com o primeiro nó.
+</p>
+A mensagem enviada é criptografada em várias camadas, como uma cebola. Cada nó da rota remove apenas uma dessas camadas e conhece somente três informações: de onde recebeu a mensagem, para onde deve enviá-la e a chave necessária para descriptografar sua camada. Esse processo se repete até o Exit Node, que remove a última camada e envia os dados ao destino final.
+<p>
+A resposta retorna pelo mesmo caminho, mas cada nó adiciona novamente sua camada de criptografia. Como apenas o computador do usuário possui todas as chaves, somente ele consegue descriptografar completamente a mensagem.
+</p>
+Dessa forma, mesmo que a comunicação seja interceptada, o invasor verá apenas dados criptografados e informações limitadas sobre os nós anterior e seguinte, sem conseguir identificar o usuário nem o conteúdo da mensagem.
+    <h1>Boas práticas de segurança</h1>
+
+<p>Para aumentar a segurança ao acessar a Dark Web, é recomendável utilizar mecanismos adicionais de proteção, como uma sandbox, que isola a navegação em uma área restrita do sistema para impedir que eventuais malwares afetem o restante da máquina. Também é comum o uso de VPNs, firewalls e outras ferramentas de segurança, que ajudam a reforçar a privacidade e a proteção contra ameaças durante a navegação.</p>
+    </div>
+</div>
+
+<h3>
+    <u>DIREITOS RESERVADOS AO GRUPO</u>
+</h3>
+
+<script>
+
+function trocarPagina(pagina){
+
+    const overlay = document.querySelector(".overlay");
+
+    overlay.classList.add("animar");
+
+    setTimeout(() => {
+        window.location.href = pagina;
+    }, 900);
+}
+
+</script>
+
+<script src="matrix.js"></script>
+
+</body>
+</html>

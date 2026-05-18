@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="estilo.css">
+    <title>Trabalho redes</title>
+</head>
+
+<body>
+
+<div class="matrix-container">
+    <canvas id="matrix"></canvas>
+</div>
+
+<div class="overlay"></div>
+
+<div class="cabeçalho">
+
+    <h1><u>TRABALHO REDES</u></h1>
+
+    <div class="menu">
+
+        <a href="#" onclick="trocarPagina('main.html')" class="caixa_clicavel">
+            Início
+        </a>
+        <a href="#" onclick="trocarPagina('DNS.html')" class="caixa_clicavel">
+            DNS
+        </a>
+
+        <a href="#" onclick="trocarPagina('deep_web.html')" class="caixa_clicavel">
+            DEEP WEB
+        </a>
+
+        <a href="#" onclick="trocarPagina('darkweb.html')" class="caixa_clicavel">
+            DARK WEB
+        </a>
+        <a href="#" onclick="trocarPagina('rede_tor.html')" class="caixa_clicavel">
+            Dark Web: A rede Tor
+        </a>
+
+        <a href="#" onclick="trocarPagina('Proto.html')" class="caixa_clicavel">
+            Protocolos e Resolução
+        </a>
+
+        <a href="#" onclick="trocarPagina('Redes_O.html')" class="caixa_clicavel">
+            Outras Redes Obscuras
+        </a>
+        <a href="#" onclick="trocarPagina('conclusao.html')" class="caixa_clicavel">
+            Conclusão
+        </a>
+
+        <a href="#" onclick="trocarPagina('referencias.html')" class="caixa_clicavel">
+            Referências
+        </a>
+
+    </div>
+
+</div>
+
+<div class="caixa_central">
+
+    <div class="caixa">
+        <h1> Outras Redes Obscuras </h1>
+        <p>Embora o Tor seja a rede mais conhecida e utilizada para acesso à Dark Web, ele não é o único. Existem outras redes com objetivos e funcionamentos distintos, cada uma com suas próprias características e casos de uso. </p>
+        <h2>I2P (Invisible Internet Project)</h2>
+        <p>O I2P é uma rede descentralizada Point to Point (P2P), totalmente criptografada de ponta-a-ponta, projetada para oferecer anonimato e privacidade. Diferentemente do Tor, que frequentemente é usado para acessar a internet pública de forma anônima, o I2P funciona principalmente como uma darknet fechada — o tráfego permanece dentro da própria rede, usando “túneis virtuais” unidirecionais de entrada e saída. Dessa forma, observadores externos não conseguem visualizar o conteúdo, a origem ou o destino das mensagens. A rede suporta diversos serviços, como BitTorrent, e-mail e hospedagem de sites (chamados de eepsites). </p>
+    </div>
+    <div class="secao-web">
+    <h2 class="titulo-secao">FreeNet (Hypanet)</h2>
+    <p class="texto-secao">
+        <p>A FreeNet, ou Hyphanet, é uma rede descentralizada, que foi projetada especificamente para garantir liberdade de expressão, anonimato e resistência à censura. Ela funciona como um proxy de cache criptografado e distribuído, no qual os usuários contribuem com parte de sua largura de banda e espaço em disco (chamado de data store) para armazenar pedaços de dados anonimamente. Assim como o I2P, não possui nós de saída para a internet pública. Um de seus maiores diferenciais é o modo darknet, que permite conexões exclusivas entre os usuários de confiança, tornando a rede extremamente difícil de ser detectada ou bloqueada. </p>
+    <h2 class="titulo-secao">Lokinet</h2>
+    <p> A Lokinet é uma rede que também utiliza roteamento em cebola (Onion Routing), considerada por alguns usuários como uma alternativa mais eficiente que o Tor. Seu principal diferencial é funcionar como um roteador de rede completo (ao invés de se limitar a um navegador, ela roteia toda a conexão de internet da máquina, permitindo o uso de diversos protocolos além do HTTP). Sua infraestrutura é composta por cerca de 1.700 nós, mantidos por colaboradores que são incentivados por criptomoeda, e é a base do aplicativo de mensagens Session. Além disso, os sites dessa rede usam o endereço .loki e as comunicações ocorrem sem endereços IP, protegendo os usuários contra vigilância e ataques de temporização.</p>
+    </div>
+</div>
+
+<h3>
+    <u>DIREITOS RESERVADOS AO GRUPO</u>
+</h3>
+
+<script>
+
+function trocarPagina(pagina){
+
+    const overlay = document.querySelector(".overlay");
+
+    overlay.classList.add("animar");
+
+    setTimeout(() => {
+        window.location.href = pagina;
+    }, 900);
+}
+
+</script>
+
+<script src="matrix.js"></script>
+
+</body>
+</html>

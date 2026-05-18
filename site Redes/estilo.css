@@ -48,46 +48,62 @@ h1{
 
 /* CAIXAS */
 
-.caixa{
-    width: 300px;
-    height: 200px;
-
-    background-color: rgba(0, 0, 0, 0.75);
-
-    color: #00ff00;
-
-    text-align: left;
-
-    padding: 30px;
-
-    border-radius: 10px;
-
-    border: 1px solid #00ff00;
-
-    backdrop-filter: blur(4px);
-
-    box-shadow: 0 0 15px rgba(0,255,0,0.3);
-}
-
+/* CAIXA CENTRAL */
 .caixa_central{
-    margin: auto;
+    margin: 30px auto;
+    width: 1300px;
+    min-height: 500px;
 
     background-color: rgba(0,0,0,0.7);
 
-    width: 1300px;
-    height: 500px;
-
+    border: 1px solid #00ff00;
     border-radius: 10px;
 
-    border: 1px solid #00ff00;
-
     backdrop-filter: blur(6px);
-
     box-shadow: 0 0 20px rgba(0,255,0,0.2);
 
     padding: 30px;
+    box-sizing: border-box;
+
+    /* texto e imagem lado a lado */
+    display: flex;
+    gap: 30px;
+    align-items: stretch;   /* ambos ficam com a mesma altura */
+}
+
+/* CAIXA DE TEXTO */
+.caixa{
+    width: 70%;             /* ocupa 45% da largura */
+    height: 440px;
+
+    background-color: rgba(0, 0, 0, 0.75);
+    color: #00ff00;
+
+    text-align: left;
+    padding: 30px;
+
+    border: 1px solid #00ff00;
+    border-radius: 10px;
+
+    backdrop-filter: blur(4px);
+    box-shadow: 0 0 15px rgba(0,255,0,0.3);
 
     box-sizing: border-box;
+    overflow-y: auto;       /* barra de rolagem se necessário */
+}
+
+/* IMAGEM */
+.imagem-lateral{
+    width: 55%;             /* ocupa 55% da largura */
+    height: 440px;
+
+    border: 1px solid #00ff00;
+    border-radius: 10px;
+
+    box-shadow: 0 0 15px rgba(0,255,0,0.3);
+
+    object-fit: cover;      /* preenche o espaço sem deformar */
+    display: block;
 }
 
 /* MENU */
@@ -203,4 +219,38 @@ h1{
         top: 100%;
         filter: hue-rotate(0deg);
     }
+}
+/* BLOCO COM TÍTULO + TEXTO */
+/* BLOCO COM TÍTULO EM CIMA E TEXTO ABAIXO */
+.secao-web{
+    width: 900px;
+    margin-top: 20px;
+    text-align: left;
+}
+
+/* TÍTULO */
+.titulo-secao{
+    margin: 0 0 20px 0;         /* espaço abaixo do título */
+
+    color: #00ff00;
+    font-size: 20px;
+    font-family: monospace;
+    font-weight: bold;
+
+    text-shadow:
+        0 0 5px #00ff00,
+        0 0 10px #00ff00,
+        0 0 20px #00ff00;
+}
+
+/* TEXTO */
+.texto-secao{
+    margin: 0;
+
+    color: white;
+    font-size: 15px;
+    line-height: 1.6;
+    font-family: monospace;
+
+    text-align: justify;
 }

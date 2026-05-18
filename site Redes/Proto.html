@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="estilo.css">
+    <title>Trabalho redes</title>
+</head>
+
+<body>
+
+<div class="matrix-container">
+    <canvas id="matrix"></canvas>
+</div>
+
+<div class="overlay"></div>
+
+<div class="cabeçalho">
+
+    <h1><u>TRABALHO REDES</u></h1>
+
+    <div class="menu">
+
+        <a href="#" onclick="trocarPagina('main.html')" class="caixa_clicavel">
+            Início
+        </a>
+        <a href="#" onclick="trocarPagina('DNS.html')" class="caixa_clicavel">
+            DNS
+        </a>
+
+        <a href="#" onclick="trocarPagina('deep_web.html')" class="caixa_clicavel">
+            DEEP WEB
+        </a>
+
+        <a href="#" onclick="trocarPagina('darkweb.html')" class="caixa_clicavel">
+            DARK WEB
+        </a>
+        <a href="#" onclick="trocarPagina('rede_tor.html')" class="caixa_clicavel">
+            Dark Web: A rede Tor
+        </a>
+
+        <a href="#" onclick="trocarPagina('Proto.html')" class="caixa_clicavel">
+            Protocolos e Resolução
+        </a>
+
+        <a href="#" onclick="trocarPagina('Redes_O.html')" class="caixa_clicavel">
+            Outras Redes Obscuras
+        </a>
+        <a href="#" onclick="trocarPagina('conclusao.html')" class="caixa_clicavel">
+            Conclusão
+        </a>
+
+        <a href="#" onclick="trocarPagina('referencias.html')" class="caixa_clicavel">
+            Referências
+        </a>
+
+    </div>
+
+</div>
+
+<div class="caixa_central">
+
+    <div class="caixa">
+        <h1> Hidden Services (Serviços Ocultos) </h1>
+       
+<p>Como visto anteriormente, a rede Tor originalmente não era anônima de ponta-a-ponta, pois os Exit Nodes se conectam com o servidor sem qualquer tipo de criptografia. Tendo isso em mente, os Hidden Services foram desenvolvidos usando o próprio Tor.
+</p>
+<p> invés de se conectar diretamente com um Exit Node do caminho na rede Tor, o servidor se “esconde” por trás de outros nós e ambos usuário e servidor usam de conexões intermediárias e senhas para se conectarem, sem que se conheçam.
+</p>
+
+
+    </div>
+    <div class="secao-web">
+    <h2 class="titulo-secao"></h2>
+
+    <p class="texto-secao">
+    <h1>Conexão Ponta-a-Ponta (End-to-End)</h1>
+
+    </p>Um Hidden Service (ou serviço oculto) permite que um servidor na rede Tor permaneça anônimo, sem revelar seu endereço IP. Para isso, o servidor seleciona alguns nós da rede para atuarem como Pontos de Introdução (Introduction Points) e publica suas informações em uma estrutura distribuída, acessível por meio de um endereço .onion.
+<p>
+Quando um usuário deseja acessar esse serviço, ele utiliza o endereço .onion para localizar os Pontos de Introdução e escolhe um nó aleatório da rede como Ponto de Encontro (Rendezvous Point). O cliente e o servidor então estabelecem a conexão por meio desse ponto intermediário, sem que nenhum dos dois revele sua identidade.
+</p>
+<p>
+Dessa forma, os Hidden Services garantem anonimato tanto para o usuário quanto para o servidor, proporcionando uma comunicação totalmente anônima dentro da rede Tor.
+</p>
+    </div>
+</div>
+
+<h3>
+    <u>DIREITOS RESERVADOS AO GRUPO</u>
+</h3>
+
+<script>
+
+function trocarPagina(pagina){
+
+    const overlay = document.querySelector(".overlay");
+
+    overlay.classList.add("animar");
+
+    setTimeout(() => {
+        window.location.href = pagina;
+    }, 900);
+}
+
+</script>
+
+<script src="matrix.js"></script>
+
+</body>
+</html>

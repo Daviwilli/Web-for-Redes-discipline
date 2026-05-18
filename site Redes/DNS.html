@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="estilo.css">
+    <title>Trabalho redes</title>
+</head>
+
+<body>
+
+<div class="matrix-container">
+    <canvas id="matrix"></canvas>
+</div>
+
+<div class="overlay"></div>
+
+<div class="cabeçalho">
+
+    <h1><u>TRABALHO REDES</u></h1>
+
+    <div class="menu">
+
+        <a href="#" onclick="trocarPagina('main.html')" class="caixa_clicavel">
+            Início
+        </a>
+        <a href="#" onclick="trocarPagina('DNS.html')" class="caixa_clicavel">
+            DNS
+        </a>
+
+        <a href="#" onclick="trocarPagina('deep_web.html')" class="caixa_clicavel">
+            DEEP WEB
+        </a>
+
+        <a href="#" onclick="trocarPagina('darkweb.html')" class="caixa_clicavel">
+            DARK WEB
+        </a>
+        <a href="#" onclick="trocarPagina('rede_tor.html')" class="caixa_clicavel">
+            Dark Web: A rede Tor
+        </a>
+
+        <a href="#" onclick="trocarPagina('Proto.html')" class="caixa_clicavel">
+            Protocolos e Resolução
+        </a>
+
+        <a href="#" onclick="trocarPagina('Redes_O.html')" class="caixa_clicavel">
+            Outras Redes Obscuras
+        </a>
+        <a href="#" onclick="trocarPagina('conclusao.html')" class="caixa_clicavel">
+            Conclusão
+        </a>
+
+        <a href="#" onclick="trocarPagina('referencias.html')" class="caixa_clicavel">
+            Referências
+        </a>
+
+    </div>
+
+</div>
+
+<div class="caixa_central">
+
+    <div class="caixa">
+        <h1> DNS </h1>
+       O DNS (Domain Name System) é um sistema responsável por traduzir nomes de domínio legíveis por humanos, como Google.com ou OpenAI
+.com, em endereços IP numéricos, como 142.250.219.46. Esse processo funciona como uma “lista telefônica” da internet.
+<br>
+<br>
+Quando um usuário digita um endereço no navegador, o seguinte ocorre:
+
+<ol>O navegador consulta o DNS para descobrir o endereço IP correspondente.</ol>
+<ol>O computador estabelece conexão com o servidor.</ol>
+<ol>O servidor envia o conteúdo HTML da página.</ol>
+<ol>O navegador interpreta o HTML e exibe a página ao usuário.</ol>
+
+Sem o DNS, seria necessário memorizar endereços IP para acessar qualquer site.
+
+
+    </div>
+    <div class="secao-web">
+    <h2 class="titulo-secao">Surface Web</h2>
+
+    <p class="texto-secao">
+        A Surface Web é a parte da Web acessível e indexada pelos mecanismos
+        de busca, como Google, Bing e Yahoo!. Ela inclui páginas públicas que
+        podem ser encontradas por meio de pesquisas comuns.
+        <br>
+        <br>
+        Os mecanismos de busca utilizam programas automáticos chamados crawlers, spiders ou robôs de indexação.
+
+        <br>
+        <br>
+        Para que uma página pertença à Surface Web, ela deve:
+
+    <ul>Ser publicamente acessível. </ul>
+    <ul>Não exigir autenticação.</ul>
+    <ul>Permitir acesso dos robôs.</ul>
+    <ul>Possuir URLs identificáveis.</ul>
+    <ul>Não estar bloqueada pelo arquivo robots.txt.</ul>
+    <ul>Ter conteúdo renderizável pelos crawlers.</ul>
+    </p>
+
+</div>
+</div>
+
+<h3>
+    <u>DIREITOS RESERVADOS AO GRUPO</u>
+</h3>
+
+<script>
+
+function trocarPagina(pagina){
+
+    const overlay = document.querySelector(".overlay");
+
+    overlay.classList.add("animar");
+
+    setTimeout(() => {
+        window.location.href = pagina;
+    }, 900);
+}
+
+</script>
+
+<script src="matrix.js"></script>
+
+</body>
+</html>
